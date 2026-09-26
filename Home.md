@@ -16,3 +16,7 @@ Know your board. Make the connection.
 [Board directory](https://valleytech-black-wire-guide.pages.dev/wiki/boards/) · [Displays, sensors & modules](https://valleytech-black-wire-guide.pages.dev/wiki/modules/)
 
 First Edition / 2026. Coverage includes incomplete and family records; see the coverage policy.
+
+## Current software publication / 0.6.1
+
+Published to [GitHub](https://github.com/valleytechsolutions/black-wire-desktop/releases/tag/v0.6.1), [the live guide](https://valleytech-black-wire-guide.pages.dev/) and the Valleytech store embed. PDF touch scrolling, rotation, rendering limits, page navigation and retry are fixed. All 194 PDF documents / 732 pages rendered successfully. [Source additions and remaining gaps](https://github.com/valleytechsolutions/black-wire-pinouts/blob/main/docs/QUALITY-AUDIT-2026.09.6.md) accompany collection snapshot 2026.09.6; the book is unchanged. Windows x64 is unsigned; browser and packaged-app checks passed, with no clean-machine installation claim.
