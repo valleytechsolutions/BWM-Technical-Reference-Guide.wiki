@@ -2,10 +2,17 @@
 
 Know your board. Make the connection.
 
-[Open the guide](https://valleytech-black-wire-guide.pages.dev/) · [Windows downloads](https://github.com/valleytechsolutions/black-wire-desktop/releases/latest) · [Pinout collection](https://github.com/valleytechsolutions/black-wire-pinouts)
+[Open the guide](https://valleytech-black-wire-guide.pages.dev/) · [Public reference wiki](https://valleytech-black-wire-guide.pages.dev/wiki/) · [Windows downloads](https://github.com/valleytechsolutions/black-wire-desktop/releases/latest)
 
-A reference workbench for ESP32, Arduino, Raspberry Pi, RP2040/RP2350, displays, sensors and maker modules. Search exact models, inspect original pinout sources and keep useful boards saved locally.
+- [Start at the workbench](https://github.com/valleytechsolutions/black-wire-desktop/wiki/getting-started) — Find the exact board, open a useful pinout and keep its source and revision close.
+- [How to read a pinout reference](https://github.com/valleytechsolutions/black-wire-desktop/wiki/reading-pinouts) — Distinguish physical connector positions, GPIO names and alternate functions before wiring.
+- [GPIO, I²C, SPI and UART](https://github.com/valleytechsolutions/black-wire-desktop/wiki/gpio-and-interfaces) — A quick introduction to the signal names you will meet in maker pinout sheets.
+- [Identify displays and sensors](https://github.com/valleytechsolutions/black-wire-desktop/wiki/displays-and-sensors) — Use controller, interface, board revision and physical connectors to distinguish similar modules.
+- [Find a power-module reference](https://github.com/valleytechsolutions/black-wire-desktop/wiki/power-module-identification) — Distinguish buck, boost, buck-boost, charger and protection records before selecting a pinout.
+- [Search, themes and saved boards](https://github.com/valleytechsolutions/black-wire-desktop/wiki/search-and-shortcuts) — Use keyboard search, scope filters, dark or light mode, original downloads and workbench backups.
+- [Coverage, sources and review status](https://github.com/valleytechsolutions/black-wire-desktop/wiki/coverage-and-sources) — What each coverage label means and where the remaining documentation gaps are recorded.
+- [Help improve the maker reference](https://github.com/valleytechsolutions/black-wire-desktop/wiki/contributing) — Report errors, contribute sources and request hardware with enough evidence to review.
 
-Coverage includes family records and incomplete documentation. A pinout-source label is not an all-pin approval. Check the board revision, physical orientation and manufacturer electrical limits before wiring.
+[Board directory](https://valleytech-black-wire-guide.pages.dev/wiki/boards/) · [Displays, sensors & modules](https://valleytech-black-wire-guide.pages.dev/wiki/modules/)
 
-First Edition / 2026. Software releases and collection snapshots are versioned separately.
+First Edition / 2026. Coverage includes incomplete and family records; see the coverage policy.

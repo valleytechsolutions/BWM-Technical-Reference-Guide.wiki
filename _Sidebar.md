@@ -1,0 +1,10 @@
+[Home](https://github.com/valleytechsolutions/black-wire-desktop/wiki)
+
+- [Help improve the maker reference](https://github.com/valleytechsolutions/black-wire-desktop/wiki/contributing)
+- [Coverage, sources and review status](https://github.com/valleytechsolutions/black-wire-desktop/wiki/coverage-and-sources)
+- [Identify displays and sensors](https://github.com/valleytechsolutions/black-wire-desktop/wiki/displays-and-sensors)
+- [Start at the workbench](https://github.com/valleytechsolutions/black-wire-desktop/wiki/getting-started)
+- [GPIO, I²C, SPI and UART](https://github.com/valleytechsolutions/black-wire-desktop/wiki/gpio-and-interfaces)
+- [Find a power-module reference](https://github.com/valleytechsolutions/black-wire-desktop/wiki/power-module-identification)
+- [How to read a pinout reference](https://github.com/valleytechsolutions/black-wire-desktop/wiki/reading-pinouts)
+- [Search, themes and saved boards](https://github.com/valleytechsolutions/black-wire-desktop/wiki/search-and-shortcuts)
