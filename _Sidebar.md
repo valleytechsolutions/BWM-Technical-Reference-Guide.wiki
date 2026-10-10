@@ -1,5 +1,6 @@
 [Home](https://github.com/valleytechsolutions/black-wire-desktop/wiki)
 
+- [High Boy V2_03 schematic](https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide/wiki/highboy-schematic)
 - [HaleHound and Elechouse hardware references](https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide/wiki/halehound-and-elechouse-hardware)
 - [Datasheets, I/O boards and carrier revisions](https://github.com/valleytechsolutions/black-wire-desktop/wiki/datasheets-and-io-boards)
 - [ARM, x86 and RISC-V computers](https://github.com/valleytechsolutions/black-wire-desktop/wiki/single-board-computers)
