@@ -4,6 +4,7 @@ Board pinouts, manufacturer source files and power data. Every reference keeps i
 
 [Open the guide](https://valleytech-black-wire-guide.pages.dev/) · [Public reference wiki](https://valleytech-black-wire-guide.pages.dev/wiki/) · [Windows downloads](https://github.com/valleytechsolutions/BWM-Technical-Reference-Guide/releases)
 
+- [November 25 GPIO pinouts and revised boards](november-25-gpio-pinouts.md) — Collection 2026.11.2 adds 40 listings and identifies revised XIAO pads.
 - [November hardware references, including the November 7 Cerberus addition](november-3-hardware-update.md) — Collection 2026.11.1: 15 new listings, 3 updated listings and 33 references, including 9 physical pinout images.
 - [October 30: new hardware references and desktop collection update](october-30-hardware-update.md) — Collection 2026.10.6 adds 13 listings, updates one board and saves 39 references.
 - [Wiring & protocols](Wiring.md) — Original connection diagrams and practical guides.
